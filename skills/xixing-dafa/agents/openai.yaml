@@ -1,0 +1,6 @@
+interface:
+  display_name: "吸星大法"
+  short_description: "洗髓优化旧技能，吸星提取独到能力，炼化成专属的同类单入口"
+  default_prompt: "用 $xixing-dafa 整理我的技能库。先说说难度，问我有什么特殊要求、希望参与到哪一步。"
+policy:
+  allow_implicit_invocation: false
